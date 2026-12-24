@@ -1,15 +1,10 @@
 ---
 title: "Wi-Fi connectivity issues with RTL8852BE on Linux"
 date: "2025-08-09T05:35:20.773Z"
-description: "I recently bought a laptop that came with an RTL8852BE network controller. After installing Debian, I faced an issue with the wireless connection: it wouldn't disconnect or show any errors, but traffic would stop moving. So I went online to look for a solution.\n\n![Smart home wireless network router device](https://fakeplastictrees.ee/media/ed5a3410-2478-4581-af56-842134b6cbc7)\n\n_[Photo by Jakub Zerdzicki](https://www.pexels.com/photo/smart-home-wireless-network-router-device-28348054/)_"
 tags: ["Hardware", "Linux", "Networking"]
 ---
 
 I recently bought a laptop that came with an RTL8852BE network controller. After installing Debian, I faced an issue with the wireless connection: it wouldn't disconnect or show any errors, but traffic would stop moving. So I went online to look for a solution.
-
-![Smart home wireless network router device](https://fakeplastictrees.ee/media/ed5a3410-2478-4581-af56-842134b6cbc7)
-
-_[Photo by Jakub Zerdzicki](https://www.pexels.com/photo/smart-home-wireless-network-router-device-28348054/)_
 
 ## Fix
 
