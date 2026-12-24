@@ -26,37 +26,4 @@ Now the connection is stable.
 
 ## Lenovo support
 
-The driver documentation attributes the problem to "their BIOS that does not handle the PCIe interface correctly", so perhaps a BIOS update now or in the future might fix the issue. But I've yet to test that because Lenovo only offers a Windows executable file for BIOS updates, and their chatbot has the working memory of a cadaver.
-
-![Screenshot of Lenovo's "Lena" virtual assistant chat showing a conversation about updating the BIOS on a Linux system. The assistant gives detailed steps involving downloading an ISO image, but the user replies that there is no ISO file for the product. The assistant then asks the user to rephrase their question, seemingly forgetting its own earlier instructions relied on an ISO file.](https://fakeplastictrees.ee/media/d0a473cb-46dd-41d1-b8b0-c6174346854d)
-
-And here's more!
-
-
-> **Me:** Can I talk to a human via email?
-
-> **Lena:** It seems you would like to speak with an agent. To assist you more effectively, could you please provide additional details about your issue?
-
-> **Me:** I cannot update the BIOS on an IdeaPad Slim 5 15ARP10. The update file is only for Windows, there is no iso file to flash a USB drive and install it manually via the BIOS itself.
-
-> **Lena:** To update the BIOS on your IdeaPad Slim 5 15ARP10, follow these steps:
-
-> Deactivate Antivirus Software: Ensure any running antivirus or security software is disabled to prevent interference during the update process.
-
-> Download the BIOS Update: Download the BIOS update file from the Lenovo support website.
-
-> Extract and Run the Update: Extract the downloaded file and run the executable file. Detailed instructions should be available in the read-me file included with the update.
-
-> Restart Your Computer: After running the update, restart your computer to complete the BIOS update process.
-
-> Unfortunately, there isn't an ISO file available for manual flashing via USB for this model. The recommended method is to update the BIOS from within Windows.
-
-> For further assistance, you can visit the Lenovo support page here.
-
-> **Me:** Give me an email to contact a real human.
-
-> **Lena:** It looks like you want to speak with an agent. To help you more effectively, could you please provide more details about your issue?
-
-![Freaked out cat meme](https://fakeplastictrees.ee/media/545cd405-f5ab-404e-9424-4d73c4dec898)
-
-Oh well. At least I don't have to manually reconnect every 15 minutes anymore.
+The driver documentation attributes the problem to "their BIOS that does not handle the PCIe interface correctly", so perhaps a BIOS update now or in the future might fix the issue. Sadly, Lenovo only offers a Windows executable file for BIOS updates 😭
