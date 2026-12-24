@@ -42,3 +42,26 @@ li {margin-block: .8rem}
   display: flex;
   gap: 1rem;
 }
+
+.copy table {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.9em;
+}
+
+.copy th, .copy td {
+  padding: .35em .6em;
+  border-bottom: 1px solid currentColor;
+  text-align: left;
+}
+
+.copy td code {white-space: nowrap}
+
+.copy pre {
+  color: light-dark(#405765, #b8cbd5);
+  white-space: break-spaces;
+  overflow-wrap: anywhere;
+}
+
+.copy {overflow-wrap: anywhere}
