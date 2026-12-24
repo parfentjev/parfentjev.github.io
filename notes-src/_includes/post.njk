@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+<article>
+  <header>
+    <time datetime="{{ page.date | isoDate }}">{{ page.date | displayDate }}</time>
+    <h1 class="note-title">{{ title | escape }}</h1>
+  </header>
+  <div class="copy">{{ content | safe }}</div>
+</article>
+<nav class="post-nav"><a href="../">all notes</a></nav>

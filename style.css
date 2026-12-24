@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light dark;
+  --accent: light-dark(#8a422e, #edac92);
+  background: light-dark(#faf6ed, #201e1a);
+  color: light-dark(#302a23, #eee8de);
+}
+* {box-sizing: border-box}
+body {margin: 0; padding: clamp(1rem, 6vw, 5rem) 1rem; font-family: Georgia, serif}
+main {margin-inline: auto}
+time {font: 600 .78rem/1.5 system-ui; letter-spacing: .09em; text-transform: uppercase; color: var(--accent)}
+h1 {font-size: clamp(2.5rem, 7vw, 4.8rem); line-height: 1.03; margin: .25em 0 .4em; text-wrap: balance}
+.copy {font-size: clamp(1.06rem, 2vw, 1.22rem); line-height: 1.7}
+p {margin: 0 0 1.2em}
+main {max-width: 46rem}
+header {text-align: center; border-block: 1px solid var(--accent); padding-block: 2rem; margin-bottom: 2rem}
+h1 {font-weight: normal; letter-spacing: -.05em}
+.copy p:first-child::first-letter {float: left; font-size: 3.8em; line-height: .85; padding: .08em .09em 0 0; color: var(--accent)}
+a {color: var(--accent); text-underline-offset: .18em}
+nav {margin-block: 2rem}
+li {margin-block: .8rem}
+.note-title {text-transform: capitalize}
+.post-nav {text-align: center}
+
+.home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.home iframe {
+  width: min(100%, 560px);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  margin-top: 1rem;
+}
+
+.home nav {
+  display: flex;
+  gap: 1rem;
+}

@@ -1,0 +1,25 @@
+---
+layout: base.njk
+title: Notes
+pagination:
+  data: collections.posts
+  size: 10
+  reverse: true
+  alias: posts
+  generatePageOnEmptyData: true
+permalink: "/notes/{% if pagination.pageNumber %}page/{{ pagination.pageNumber + 1 }}/{% endif %}index.html"
+---
+<ul>
+  {% for post in posts %}
+  <li><time datetime="{{ post.date | isoDate }}">{{ post.date | displayDate }}</time>
+    <a class="note-title" href="{{ post.url }}">{{ post.data.title | escape }}</a></li>
+  {% else %}
+  <li>No notes yet.</li>
+  {% endfor %}
+</ul>
+{% if pagination.href.previous or pagination.href.next %}
+<nav aria-label="Notes pages">
+  {% if pagination.href.previous %}<a href="{{ pagination.href.previous }}">Newer notes</a>{% endif %}
+  {% if pagination.href.next %}<a href="{{ pagination.href.next }}">Older notes</a>{% endif %}
+</nav>
+{% endif %}
